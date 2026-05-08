@@ -1,0 +1,13 @@
+.about-hero {
+  height: 300px;
+  background: url("https://tse3.mm.bing.net/th/id/OIP.BIhJsW4gACTiuYCIhObvcgHaEJ?pid=Api&P=0&h=180")
+    center/cover;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+}
+
+.card {
+  border-radius: 15px;
+}

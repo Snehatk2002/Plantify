@@ -1,0 +1,164 @@
+/* 🌿 Plant Theme */
+:root {
+  --primary-green: #2E7D32;
+  --light-green: #66BB6A;
+  --accent-green: #A5D6A7;
+  --bg-light: #F1F8E9;
+  --dark-green: #1B5E20;
+
+  --primary-gradient: linear-gradient(135deg, #56ab2f, #a8e063);
+  --dark-gradient: linear-gradient(135deg, #1B5E20, #43A047);
+}
+
+/* 🌿 BODY */
+body {
+  background: linear-gradient(135deg, #F1F8E9, #C8E6C9);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌿 NAVBAR */
+.navbar {
+  background: var(--dark-gradient) !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: white !important;
+}
+
+/* Navbar button */
+.navbar .btn {
+  border-radius: 20px;
+  padding: 5px 15px;
+  background-color:var(--dark-gradient) ;
+}
+
+
+/* 🌿 BUTTON (FIXED → gradient) */
+.btn-plant {
+  background: var(--primary-gradient);
+  color: white;
+  border-radius: 25px;
+  padding: 10px 20px;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-plant:hover {
+  background: var(--dark-gradient);
+  transform: scale(1.05);
+}
+
+/* 🌿 CARDS */
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: 0.3s ease;
+  background: linear-gradient(135deg, #ffffff, #e8f5e9);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* 🌿 IMAGE EFFECT */
+.card img {
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* 🌿 SECTION TITLE */
+.section-title {
+  color: var(--dark-green);
+  font-weight: bold;
+}
+
+/* 🌿 HERO OVERLAY (FIXED) */
+.hero-overlay {
+  background: rgba(0,0,0,0.5);
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🌟 FEATURES */
+.features-section {
+  background: linear-gradient(135deg, #ffffff, #e8f5e9);
+  border-radius: 20px;
+  margin: 40px auto;
+  width: 95%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.feature-box {
+  background: rgba(255,255,255,0.7);
+  border-radius: 15px;
+  transition: 0.3s;
+  backdrop-filter: blur(8px);
+}
+
+.feature-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(46,125,50,0.2);
+}
+
+.icon {
+  font-size: 40px;
+}
+
+/* 🌿 CARE SECTION (FULL FIXED) */
+.care-section {
+  position: relative;  /* IMPORTANT */
+  background: url("https://tse3.mm.bing.net/th/id/OIP.g1Rh5yDzFP5tJLs5h0G8kQHaE8?pid=Api&P=0&h=180");
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  margin: 40px auto;
+  width: 95%;
+  overflow: hidden;
+}
+
+/* 🌿 DARK OVERLAY */
+.care-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* 🌿 CONTENT ABOVE OVERLAY */
+.care-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* 🌿 GLASS CARD */
+.care-content {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  padding: 20px;
+}
+
+/* 🌿 TEXT */
+.care-content h2 {
+  color: #1B5E20;
+}
+
+.care-content p {
+  color: #333;
+}
+
+/* 🌿 FOOTER */
+footer {
+  background: var(--dark-gradient);
+  color: white;
+}

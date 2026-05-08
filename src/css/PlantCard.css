@@ -1,0 +1,112 @@
+/* 🌿 CARD MAIN */
+.plant-card {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffffff, #e8f5e9);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+/* 🌿 HOVER EFFECT */
+.plant-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* 🌿 IMAGE */
+.plant-card img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* 🌿 IMAGE ZOOM */
+.plant-card:hover img {
+  transform: scale(1.08);
+}
+
+/* 🌿 CATEGORY BADGE */
+.plant-card .badge {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2E7D32, #66BB6A);
+}
+
+/* 🌿 CARD BODY */
+.plant-card .card-body {
+  padding: 16px;
+}
+
+/* 🌿 TITLE */
+.plant-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1B5E20;
+  margin-bottom: 5px;
+}
+
+/* 🌿 DESCRIPTION */
+.plant-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+  min-height: 40px;
+  line-height: 1.4;
+}
+
+/* 🌿 PRICE */
+.plant-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 5px;
+}
+
+/* 🌿 RATING */
+.rating {
+  font-size: 15px;
+  color: #fbc02d;
+  margin-bottom: 10px;
+}
+
+/* 🌿 BUTTON */
+.btn-plant {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+  color: white;
+  border-radius: 25px;
+  border: none;
+  padding: 8px 18px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* 🌿 BUTTON HOVER */
+.btn-plant:hover {
+  background: linear-gradient(135deg, #1B5E20, #43A047);
+  transform: scale(1.05);
+}
+
+/* 🌿 SMALL BUTTON (OPTIONAL) */
+.btn-outline-success {
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* 🌿 RESPONSIVE */
+@media (max-width: 768px) {
+  .plant-card img {
+    height: 180px;
+  }
+
+  .plant-title {
+    font-size: 16px;
+  }
+
+  .plant-price {
+    font-size: 16px;
+  }
+}

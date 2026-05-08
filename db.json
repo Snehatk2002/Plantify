@@ -1,0 +1,232 @@
+{
+  "users": [
+    {
+      "name": "Sneha",
+      "email": "snehatk890@gmail.com",
+      "phone": "6282011259",
+      "password": "Sneha123",
+      "id": "WIihl0wGKOw"
+    },
+    {
+      "name": "jafna",
+      "email": "jafnakusman@gmail.com",
+      "phone": "6282011259",
+      "password": "Jafna123",
+      "id": "ubOZ85jUPFY"
+    },
+    {
+      "name": "Vishnu Das",
+      "email": "dvishnu640@gmail.com",
+      "phone": "9656352771",
+      "password": "Vishnu123",
+      "id": "1cDGidPm6A4"
+    }
+  ],
+  "plants": [
+    {
+      "name": "Money Plant",
+      "category": "Indoor",
+      "price": "167",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.pmCx30WrGa_VoFEHl_B6XwHaFj?pid=Api&P=0&h=180",
+      "description": "Popular indoor decorative plant",
+      "rating": "4.5",
+      "id": "KuWm3ixba-o"
+    },
+    {
+      "name": "Snake Plant",
+      "category": "Indoor",
+      "price": "250",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.bnHJI9vY0F_Gl37ncABZHwHaLH?pid=Api&P=0&h=180",
+      "description": "Low maintenance indoor plant",
+      "rating": "4.6 ",
+      "id": "XYMXjTFYYzA"
+    },
+    {
+      "name": "Tulsi",
+      "category": "Medicinal",
+      "price": "100",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.E-sf_neJ5b4UaJty5YoQ1gHaFj?pid=Api&P=0&h=180",
+      "description": "Holy basil with medicinal benefits",
+      "rating": "4.8",
+      "id": "Ni7UYfbFp4I"
+    },
+    {
+      "name": "Rose",
+      "category": "Flowering",
+      "price": "200",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.xgd1YeIZe5zVes1BJ1FjCgHaE7?pid=Api&P=0&h=180",
+      "description": "Beautiful flowering plant\"",
+      "rating": "4.5",
+      "id": "60DnAiKz4K0"
+    },
+    {
+      "name": "Jasmine",
+      "category": "Flowering",
+      "price": "300",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.CXthjZ2uLTd-4vY2VNyqJAHaFj?pid=Api&P=0&h=180",
+      "description": "Fragrant white flowers",
+      "rating": "4.7",
+      "id": "0sEyDjUCxTA"
+    },
+    {
+      "name": "Cactus",
+      "category": "Outdoor",
+      "price": "200",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.xqdtOHLGjer2FtuqJmkOSQHaKO?pid=Api&P=0&h=180",
+      "description": "Low water desert plant",
+      "rating": "4.5",
+      "id": "wLlQ3UP5q8g"
+    },
+    {
+      "name": "Areca Palm",
+      "category": "Indoor",
+      "price": "200",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.8Thi6PnkFunHEv75EKgkngHaJ4?pid=Api&P=0&h=180",
+      "description": "Air purifying indoor plant",
+      "rating": "4.7",
+      "id": "GPnvtvPvBEk"
+    },
+    {
+      "name": "Hibiscus",
+      "category": "Flowering",
+      "price": "300",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.Q7FpD8pmdKWC8G5alykJwwHaE1?pid=Api&P=0&h=180",
+      "description": "Bright colorful flowers\"",
+      "rating": "4.9",
+      "id": "d_83D0kUstU"
+    },
+    {
+      "name": "RoseMary",
+      "category": "Medicinal",
+      "price": "340",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.r4Wd-2CD7ObCky7hUlAvhwHaHa?pid=Api&P=0&h=180",
+      "description": "Medicinal plant ",
+      "rating": "4.6 ",
+      "id": "mztmsCQ85es"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "userId": "WIihl0wGKOw",
+      "items": [
+        {
+          "name": "Snake Plant",
+          "category": "Indoor",
+          "price": "250",
+          "image": "https://tse2.mm.bing.net/th/id/OIP.bnHJI9vY0F_Gl37ncABZHwHaLH?pid=Api&P=0&h=180",
+          "description": "Low maintenance indoor plant",
+          "rating": "4.6 ",
+          "id": "XYMXjTFYYzA",
+          "qty": 1
+        }
+      ],
+      "total": 250,
+      "address": "Thevarkunnath(h),Vazhenkada(post),Anamangad(via),Malappuram(dist)",
+      "phone": "6282011259",
+      "payment": "COD",
+      "status": "Placed",
+      "createdAt": "7/5/2026, 9:59:18 pm",
+      "id": "S79j_FBAW5A"
+    },
+    {
+      "userId": "WIihl0wGKOw",
+      "items": [
+        {
+          "name": "Money Plant",
+          "category": "Indoor",
+          "price": "167",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.pmCx30WrGa_VoFEHl_B6XwHaFj?pid=Api&P=0&h=180",
+          "description": "Popular indoor decorative plant",
+          "rating": "4.5",
+          "id": "KuWm3ixba-o",
+          "qty": 1
+        },
+        {
+          "name": "Snake Plant",
+          "category": "Indoor",
+          "price": "250",
+          "image": "https://tse2.mm.bing.net/th/id/OIP.bnHJI9vY0F_Gl37ncABZHwHaLH?pid=Api&P=0&h=180",
+          "description": "Low maintenance indoor plant",
+          "rating": "4.6 ",
+          "id": "XYMXjTFYYzA",
+          "qty": 1
+        }
+      ],
+      "total": 417,
+      "address": "Thevarkunnath(h),Vazhenkada(post),Anamangad(via),Malappuram(dist)",
+      "phone": "6282011259",
+      "payment": "UPI",
+      "status": "Placed",
+      "createdAt": "7/5/2026, 9:59:32 pm",
+      "id": "NYTqQhykyUo"
+    },
+    {
+      "userId": "ubOZ85jUPFY",
+      "items": [
+        {
+          "name": "Areca Palm",
+          "category": "Indoor",
+          "price": "200",
+          "image": "https://tse3.mm.bing.net/th/id/OIP.8Thi6PnkFunHEv75EKgkngHaJ4?pid=Api&P=0&h=180",
+          "description": "Air purifying indoor plant",
+          "rating": "4.7",
+          "id": "GPnvtvPvBEk",
+          "qty": 1
+        }
+      ],
+      "total": 200,
+      "address": "malappuram",
+      "phone": "9656355277",
+      "payment": "COD",
+      "status": "Placed",
+      "createdAt": "7/5/2026, 10:00:57 pm",
+      "id": "T7zTtA2Z0bg"
+    },
+    {
+      "userId": "ubOZ85jUPFY",
+      "items": [
+        {
+          "name": "Jasmine",
+          "category": "Flowering",
+          "price": "300",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.CXthjZ2uLTd-4vY2VNyqJAHaFj?pid=Api&P=0&h=180",
+          "description": "Fragrant white flowers",
+          "rating": "4.7",
+          "id": "0sEyDjUCxTA",
+          "qty": 1
+        }
+      ],
+      "total": 300,
+      "address": "malappuram",
+      "phone": "9656355277",
+      "payment": "UPI",
+      "status": "Placed",
+      "createdAt": "7/5/2026, 10:01:18 pm",
+      "id": "JWBWx3QT35c"
+    },
+    {
+      "userId": "1cDGidPm6A4",
+      "items": [
+        {
+          "name": "Snake Plant",
+          "category": "Indoor",
+          "price": "250",
+          "image": "https://tse2.mm.bing.net/th/id/OIP.bnHJI9vY0F_Gl37ncABZHwHaLH?pid=Api&P=0&h=180",
+          "description": "Low maintenance indoor plant",
+          "rating": "4.6 ",
+          "id": "XYMXjTFYYzA",
+          "qty": 1
+        }
+      ],
+      "total": 250,
+      "address": "malappuram",
+      "phone": "09656355277",
+      "payment": "UPI",
+      "status": "Placed",
+      "createdAt": "8/5/2026, 10:33:19 pm",
+      "id": "T4O3p3Xkm-U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
